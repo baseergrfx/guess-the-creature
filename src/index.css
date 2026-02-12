@@ -1,0 +1,13 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Custom aesthetics for 'Rich Design' */
+body {
+  margin: 0;
+  padding: 0;
+  background: linear-gradient(135deg, #1e1b4b 0%, #312e81 50%, #4c1d95 100%);
+  color: white;
+  min-height: 100vh;
+  font-family: 'Inter', system-ui, sans-serif;
+}

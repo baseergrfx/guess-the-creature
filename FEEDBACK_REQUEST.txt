@@ -1,0 +1,11 @@
+I am ready to make the game "unique" as you asked!
+
+Here is my plan:
+1.  **Start Screen**: A beautiful welcome screen with a "Play" button.
+2.  **Game Over with Records**: When the game ends (e.g., after 5 rounds or 3 mistakes), show a "Game Over" screen with your **High Score** (saved forever!).
+3.  **Unique Mechanics**:
+    - **Streak Bonus**: Get consecutive correct answers for bonus coins!
+    - **Sound Effects**: Simple clicks and victory sounds (using browser audio).
+    - **Confetti**: A proper celebration effect.
+
+I will start editing `index.html` to add all of this now since you asked for it!

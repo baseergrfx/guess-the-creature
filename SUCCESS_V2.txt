@@ -1,0 +1,15 @@
+# GAME UPDATED - VERSION 2.0 🚀
+
+I have completely overhauled the game!
+
+## New Features Included:
+- **Start Screen**: A proper welcome menu with a "Play" button.
+- **High Score System 🏆**: Your best score is now saved forever!
+- **Game Over Screen**: Shows your final score and lets you replay.
+- **Audio & Effects 🔊**: Added sound effects for correct/wrong answers and confetti for high scores.
+- **Progress Bar**: See how far you are in the game.
+
+## To Play:
+Simply double-click `index.html` (or refresh if it's open) to experience the new version!
+
+Let me know what you think of the new look!
