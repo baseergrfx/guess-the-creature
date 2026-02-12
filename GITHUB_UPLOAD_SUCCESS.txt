@@ -1,0 +1,13 @@
+# PROJECT UPLOADED TO GITHUB! 🚀
+
+Great news! The project has been successfully uploaded to your account.
+
+You can view it here:
+**https://github.com/baseergrfx/guess-the-creature**
+
+I've pushed all the game files, including:
+- 🎮 The complete `index.html` (Start Screen, High Scores, Game Over)
+- 📝 Documentation (`README.md`, `SUCCESS.txt`)
+- 🎨 Source code (`src/` folder for React/Vite setup)
+
+Everything is live and ready!
